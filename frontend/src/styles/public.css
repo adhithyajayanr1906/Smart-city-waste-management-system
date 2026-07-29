@@ -1,0 +1,164 @@
+/* ============================
+   PUBLIC PAGES (Home, Report, Success, 404)
+============================ */
+
+.public-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg);
+}
+
+.public-header {
+  background-color: var(--color-primary);
+  color: #fff;
+  padding: 18px 20px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.public-header h1 {
+  color: #fff;
+  font-size: 20px;
+  margin: 0;
+}
+
+.public-header .brand-icon {
+  font-size: 22px;
+  margin-right: 8px;
+}
+
+.public-content {
+  flex: 1;
+  width: 100%;
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+}
+
+/* ---------- Home Page ---------- */
+
+.home-hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.home-hero h1 {
+  font-size: 28px;
+  color: var(--color-primary-dark);
+}
+
+.home-hero p.subtitle {
+  color: var(--color-text-muted);
+  font-size: 16px;
+  max-width: 480px;
+  margin: 0 auto 28px;
+}
+
+.home-hero .home-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.home-instruction {
+  margin-top: 30px;
+  font-size: 14px;
+  color: var(--color-text-muted);
+  background-color: var(--color-primary-light);
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ---------- Location Info Card ---------- */
+
+.location-card {
+  margin-bottom: 20px;
+}
+
+.location-card h2 {
+  color: var(--color-primary-dark);
+  font-size: 20px;
+}
+
+.location-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--color-text-muted);
+  margin-top: 10px;
+}
+
+.location-meta span strong {
+  color: var(--color-text);
+}
+
+.location-code-pill {
+  display: inline-block;
+  background-color: var(--color-primary-light);
+  color: var(--color-primary-dark);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-left: 8px;
+}
+
+/* ---------- Report Form ---------- */
+
+.report-form-title {
+  margin-bottom: 16px;
+  font-size: 18px;
+}
+
+/* ---------- Success Page ---------- */
+
+.success-box {
+  text-align: center;
+  padding: 20px;
+}
+
+.success-icon {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  margin: 0 auto 20px;
+}
+
+.success-details {
+  background-color: var(--color-bg);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  margin: 20px 0;
+  text-align: left;
+  font-size: 14px;
+}
+
+.success-details div {
+  padding: 4px 0;
+}
+
+/* ---------- 404 Page ---------- */
+
+.notfound-box {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.notfound-box .code-404 {
+  font-size: 72px;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 10px;
+}

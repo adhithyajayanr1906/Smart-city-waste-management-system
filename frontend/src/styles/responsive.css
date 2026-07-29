@@ -1,0 +1,84 @@
+/* ============================
+   RESPONSIVE RULES
+============================ */
+
+/* Tablet and below */
+@media (max-width: 900px) {
+  .stat-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .public-content {
+    padding: 16px 12px 32px;
+  }
+
+  .card {
+    padding: 18px;
+  }
+
+  .home-hero {
+    padding: 40px 16px;
+  }
+
+  .home-hero h1 {
+    font-size: 22px;
+  }
+
+  .btn {
+    padding: 12px 16px;
+    font-size: 15px;
+  }
+
+  .stat-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .stat-card {
+    padding: 14px;
+  }
+
+  .stat-card .stat-value {
+    font-size: 22px;
+  }
+
+  .admin-content {
+    padding: 16px;
+  }
+
+  /* Sidebar becomes an off-canvas collapsible menu on mobile */
+  .admin-topbar {
+    display: flex;
+  }
+
+  .admin-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    z-index: 999;
+    transform: translateX(-100%);
+  }
+
+  .admin-sidebar.open {
+    transform: translateX(0);
+  }
+
+  .admin-layout {
+    flex-direction: column;
+  }
+}
+
+/* Small phones */
+@media (max-width: 380px) {
+  .stat-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .public-header h1 {
+    font-size: 17px;
+  }
+}
