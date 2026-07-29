@@ -1,0 +1,25 @@
+import API from '../api/axios'
+
+const authService = {
+  login: async (email, password) => {
+    const response = await API.post('/auth/login', { email, password })
+    return response.data
+  },
+
+  register: async (userData) => {
+    const response = await API.post('/auth/register', userData)
+    return response.data
+  },
+
+  getProfile: async () => {
+    const response = await API.get('/auth/profile')
+    return response.data
+  },
+
+  getAllUsers: async () => {
+    const response = await API.get('/auth/users')
+    return response.data
+  }
+}
+
+export default authService
